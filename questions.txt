@@ -1,0 +1,10 @@
+What is the capital of India?|New Delhi
+Which language is used for web page styling?|CSS
+What does CPU stand for?|Central Processing Unit
+Which language is popular for AI?|Python
+What does RAM stand for?|Random Access Memory
+Which company developed Windows?|Microsoft
+What is the full form of SQL?|Structured Query Language
+Which protocol is used for secure web browsing?|HTTPS
+What does HTML stand for?|HyperText Markup Language
+Which data structure stores key value pairs in Python?|Dictionary
