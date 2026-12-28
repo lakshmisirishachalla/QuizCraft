@@ -1,36 +1,34 @@
+# QuizCraft: Flashcard & Quiz Trainer
 
-# QuizCraft – Flashcard & Quiz Trainer
-
-## About the Project
-QuizCraft is a beginner-friendly Python quiz application that loads questions from a text file, asks them in random order, and displays the final score.
+## Project Description
+QuizCraft is a beginner-friendly Python quiz application that lets users play quizzes, select different decks, answer multiple-choice or typed questions, and track their progress.
 
 ## Features
-- Loads questions from a text file.
-- Randomizes question order.
-- Allows users to select the number of questions.
-- Checks answers without case sensitivity.
-- Supports multiple accepted answers.
-- Displays scores and percentages.
-- Reviews incorrect answers.
-- Allows users to replay the quiz.
+- Multiple quiz decks (Python and DBMS)
+- Multiple-choice and typed questions
+- Object-oriented programming with Question, Deck, and QuizSession classes
+- Player-wise progress tracking
+- JSON-based data storage
+- Attempts and best-score statistics
+- Automatically creates progress data when first played
 
 ## Technologies Used
 - Python
-- VS Code
-- File Handling
-- Random Module
-
-## How to Run
-1. Download or clone this repository.
-2. Open the project folder in VS Code.
-3. Run the following command:
-
-   python quiz.py
+- JSON
+- Object-Oriented Programming
 
 ## Project Files
-- quiz.py – Main Python program.
-- questions.txt – Quiz questions and answers.
+- `main.py` — main menu and program flow
+- `models.py` — quiz classes
+- `storage.py` — JSON loading and saving
+- `decks.json` — quiz question data
+- `progress.json` — automatically created when quiz progress is saved
 
-## Internship
-SkillMe – Remote Python Engineering Internship  
-Week 1 Project: QuizCraft
+## How to Run
+1. Extract the ZIP file.
+2. Open the extracted folder in VS Code.
+3. Open the terminal in that folder.
+4. Run `python main.py`.
+5. Enter a player name, choose a deck, and play.
+
+No external packages are required.

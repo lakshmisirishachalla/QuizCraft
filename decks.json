@@ -1,0 +1,84 @@
+{
+    "decks": [
+        {
+            "name": "Python",
+            "questions": [
+                {
+                    "text": "Which keyword is used to define a function in Python?",
+                    "answer": "def",
+                    "choices": [
+                        "class",
+                        "def",
+                        "function",
+                        "fun"
+                    ]
+                },
+                {
+                    "text": "What is the output of print(2 + 3)?",
+                    "answer": "5"
+                },
+                {
+                    "text": "Which data type stores True or False?",
+                    "answer": "bool",
+                    "choices": [
+                        "int",
+                        "str",
+                        "bool",
+                        "float"
+                    ]
+                },
+                {
+                    "text": "Which symbol is used for comments in Python?",
+                    "answer": "#"
+                },
+                {
+                    "text": "Which function is used to get input from the user?",
+                    "answer": "input",
+                    "choices": [
+                        "print",
+                        "input",
+                        "read",
+                        "scan"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "DBMS",
+            "questions": [
+                {
+                    "text": "What does DBMS stand for?",
+                    "answer": "Database Management System"
+                },
+                {
+                    "text": "Which language is used to query databases?",
+                    "answer": "SQL",
+                    "choices": [
+                        "HTML",
+                        "SQL",
+                        "CSS",
+                        "Python"
+                    ]
+                },
+                {
+                    "text": "Which key uniquely identifies a record?",
+                    "answer": "Primary Key",
+                    "choices": [
+                        "Foreign Key",
+                        "Primary Key",
+                        "Candidate Key",
+                        "Super Key"
+                    ]
+                },
+                {
+                    "text": "Which command retrieves data from a table?",
+                    "answer": "SELECT"
+                },
+                {
+                    "text": "What is the full form of SQL?",
+                    "answer": "Structured Query Language"
+                }
+            ]
+        }
+    ]
+}
